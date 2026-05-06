@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Gelato & Cia — Feito com amor, servido com alegria</title>
+<meta name="description" content="Sorvetes artesanais com ingredientes naturais, preparados todos os dias em Joaçaba, SC." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@300;400;500;600;700&family=Caveat:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<!-- Cursor blob -->
+<div class="cursor-blob" aria-hidden="true"></div>
+
+<!-- ========== NAV ========== -->
+<header class="nav" id="nav">
+  <a href="#top" class="nav__logo">
+    <span class="nav__logo-mark">G&amp;C</span>
+    <span class="nav__logo-word">Gelato &amp; Cia</span>
+  </a>
+  <nav class="nav__links">
+    <a href="#sobre">Sobre</a>
+    <a href="#cardapio">Cardápio</a>
+    <a href="#diferenciais">Diferenciais</a>
+    <a href="#visite">Visite</a>
+  </nav>
+  <a href="#cardapio" class="nav__cta">
+    <span>Provar agora</span>
+    <svg viewBox="0 0 16 16" width="14" height="14"><path d="M2 8h11M8 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </a>
+</header>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="top">
+  <!-- Background decorations -->
+  <div class="hero__bg" aria-hidden="true">
+    <div class="hero__halo"></div>
+    <div class="hero__grain"></div>
+    <svg class="hero__sparkle hero__sparkle--1" viewBox="0 0 24 24"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z" fill="#FFE9C7"/></svg>
+    <svg class="hero__sparkle hero__sparkle--2" viewBox="0 0 24 24"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z" fill="#FFD2E2"/></svg>
+    <svg class="hero__sparkle hero__sparkle--3" viewBox="0 0 24 24"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z" fill="#FFE9C7"/></svg>
+  </div>
+
+  <!-- Top badge -->
+  <div class="hero__badge reveal" data-delay="0">
+    <span class="hero__badge-dot"></span>
+    <span>Sorveteria artesanal · Joaçaba SC · desde 2018</span>
+  </div>
+
+  <!-- Stage: text-left | image | text-right -->
+  <div class="hero__stage">
+    <!-- LEFT TEXT -->
+    <div class="hero__side hero__side--left">
+      <div class="hero__kicker reveal" data-delay="100">
+        <span class="hero__kicker-line"></span>
+        <span>feito com</span>
+      </div>
+      <h1 class="hero__word hero__word--left reveal-word" data-delay="200">
+        <span>A</span><span>m</span><span>o</span><span>r</span><span class="hero__period">.</span>
+      </h1>
+      <p class="hero__meta reveal" data-delay="500">
+        100% natural<br/>
+        <span class="hero__meta-light">Sem corantes, sem pressa.</span>
+      </p>
+    </div>
+
+    <!-- CENTER IMAGE -->
+    <div class="hero__cone-wrap">
+      <div class="hero__platter" aria-hidden="true"></div>
+      <div class="hero__rings" aria-hidden="true">
+        <svg viewBox="0 0 600 600">
+          <defs>
+            <path id="heroRing" d="M 300, 300 m -240, 0 a 240,240 0 1,1 480,0 a 240,240 0 1,1 -480,0" />
+          </defs>
+          <text class="hero__rings-text">
+            <textPath href="#heroRing" startOffset="0">
+              · MORANGO · PISTACHE · MARACUJÁ · CHOCOLATE · BAUNILHA · COCO · LIMÃO · CARAMELO · AVELÃ · MENTA ·
+            </textPath>
+          </text>
+        </svg>
+      </div>
+      <img src="images/hero.png" alt="Casquinha artesanal com três bolas de sorvete: chocolate, baunilha e morango, com calda de chocolate e granulado." class="hero__cone" />
+      <div class="hero__shadow" aria-hidden="true"></div>
+
+      <!-- Float labels -->
+      <div class="hero__pin hero__pin--top reveal" data-delay="700">
+        <span class="hero__pin-num">01</span>
+        <span class="hero__pin-text">baunilha de Madagascar</span>
+      </div>
+      <div class="hero__pin hero__pin--mid reveal" data-delay="800">
+        <span class="hero__pin-num">02</span>
+        <span class="hero__pin-text">chocolate belga 70%</span>
+      </div>
+      <div class="hero__pin hero__pin--bot reveal" data-delay="900">
+        <span class="hero__pin-num">03</span>
+        <span class="hero__pin-text">morango da serra</span>
+      </div>
+    </div>
+
+    <!-- RIGHT TEXT -->
+    <div class="hero__side hero__side--right">
+      <div class="hero__kicker reveal" data-delay="100">
+        <span>servido com</span>
+        <span class="hero__kicker-line"></span>
+      </div>
+      <h1 class="hero__word hero__word--right reveal-word" data-delay="200">
+        <span>A</span><span>l</span><span>e</span><span>g</span><span>r</span><span>i</span><span>a</span><span class="hero__period">.</span>
+      </h1>
+      <p class="hero__meta reveal" data-delay="500">
+        Feito hoje<br/>
+        <span class="hero__meta-light">Pequenos lotes, todas as manhãs.</span>
+      </p>
+    </div>
+  </div>
+
+  <!-- Bottom row: subtitle + CTA -->
+  <div class="hero__bottom">
+    <p class="hero__sub reveal" data-delay="600">
+      Sorvetes artesanais com ingredientes naturais, preparados todos os dias para adoçar o seu momento.
+    </p>
+    <a href="#cardapio" class="hero__cta reveal" data-delay="700">
+      <span class="hero__cta-text">
+        <span>Conheça nossos sabores</span>
+        <span aria-hidden="true">Conheça nossos sabores</span>
+      </span>
+      <span class="hero__cta-icon">
+        <svg viewBox="0 0 24 24" width="18" height="18"><path d="M4 12h15M12 5l7 7-7 7" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+    </a>
+  </div>
+
+  <!-- Marquee -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Pequenos lotes</span><span class="marquee__dot">●</span>
+      <span>Ingredientes reais</span><span class="marquee__dot">●</span>
+      <span>Feito à mão</span><span class="marquee__dot">●</span>
+      <span>Receita da casa</span><span class="marquee__dot">●</span>
+      <span>Sem conservantes</span><span class="marquee__dot">●</span>
+      <span>Pequenos lotes</span><span class="marquee__dot">●</span>
+      <span>Ingredientes reais</span><span class="marquee__dot">●</span>
+      <span>Feito à mão</span><span class="marquee__dot">●</span>
+      <span>Receita da casa</span><span class="marquee__dot">●</span>
+      <span>Sem conservantes</span><span class="marquee__dot">●</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT ========== -->
+<section class="about" id="sobre">
+  <div class="about__inner">
+    <div class="about__media reveal-up">
+      <img src="images/building-outside.png" alt="Atendente entregando sorvete a um casal dentro da Gelato & Cia" />
+      <div class="about__media-tag">
+        <span class="about__media-tag-num">est. 2018</span>
+        <span class="about__media-tag-text">na esquina mais doce<br/>da cidade</span>
+      </div>
+    </div>
+
+    <div class="about__copy">
+      <span class="eyebrow reveal-up">— sobre</span>
+      <h2 class="display reveal-up">
+        Uma história feita de
+        <em class="display__em">bons ingredientes.</em>
+      </h2>
+      <div class="about__text reveal-up">
+        <p>
+          A <strong>Gelato &amp; Cia</strong> nasceu do desejo simples de oferecer algo verdadeiro. Sem corantes artificiais, sem pressa, sem fórmula pronta. Cada sabor começa com a escolha da fruta certa, do leite certo, do momento certo.
+        </p>
+        <p>
+          Somos uma sorveteria de bairro com alma artesanal — e acreditamos que um bom sorvete tem o poder de transformar qualquer tarde em uma <em>memória afetiva</em>.
+        </p>
+      </div>
+      <div class="about__stats reveal-up">
+        <div class="stat">
+          <span class="stat__num">07</span>
+          <span class="stat__lbl">anos de receita</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">38</span>
+          <span class="stat__lbl">sabores rotativos</span>
+        </div>
+        <div class="stat">
+          <span class="stat__num">0</span>
+          <span class="stat__lbl">corantes artificiais</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FLAVORS / CARDAPIO ========== -->
+<section class="flavors" id="cardapio">
+  <header class="flavors__head">
+    <span class="eyebrow eyebrow--light reveal-up">— cardápio</span>
+    <h2 class="display display--light reveal-up">
+      Nossos sabores
+      <em class="display__em">do momento.</em>
+    </h2>
+    <p class="flavors__lead reveal-up">
+      Quatro receitas que estão saindo da maquininha esta semana. O cardápio gira — venha conferir o que entrou hoje.
+    </p>
+  </header>
+
+  <div class="flavors__grid">
+    <article class="flavor flavor--strawberry reveal-up">
+      <div class="flavor__media">
+        <img src="https://images.unsplash.com/photo-1753997736808-882f73916aa7?auto=format&fit=crop&w=900&q=80" alt="Sorvete de morango com champagne" loading="lazy"/>
+      </div>
+      <div class="flavor__body">
+        <div class="flavor__top">
+          <span class="flavor__num">01</span>
+          <span class="flavor__tag">favorito da casa</span>
+        </div>
+        <h3 class="flavor__name">Morango<br/>com Champagne</h3>
+        <p class="flavor__desc">Fresco, levemente ácido e com um toque sofisticado. A combinação perfeita para quem quer surpreender o paladar.</p>
+        <div class="flavor__foot">
+          <span>Pote 120ml</span>
+          <span class="flavor__price">R$ 18</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="flavor flavor--pistachio reveal-up">
+      <div class="flavor__media">
+        <img src="https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?auto=format&fit=crop&w=900&q=80" alt="Sorvete de pistache italiano" loading="lazy"/>
+      </div>
+      <div class="flavor__body">
+        <div class="flavor__top">
+          <span class="flavor__num">02</span>
+          <span class="flavor__tag">premium</span>
+        </div>
+        <h3 class="flavor__name">Pistache<br/>Italiano</h3>
+        <p class="flavor__desc">Cremoso, rico e com aquele sabor inconfundível. Feito com pistache importado e sem adição de corantes.</p>
+        <div class="flavor__foot">
+          <span>Pote 120ml</span>
+          <span class="flavor__price">R$ 22</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="flavor flavor--passion reveal-up">
+      <div class="flavor__media">
+        <img src="https://images.unsplash.com/photo-1753997738771-59eb766c75df?auto=format&fit=crop&w=900&q=80" alt="Sorvete de maracujá com manjericão" loading="lazy"/>
+      </div>
+      <div class="flavor__body">
+        <div class="flavor__top">
+          <span class="flavor__num">03</span>
+          <span class="flavor__tag">novidade</span>
+        </div>
+        <h3 class="flavor__name">Maracujá<br/>com Manjericão</h3>
+        <p class="flavor__desc">Ousado e refrescante. A acidez tropical do maracujá encontra o frescor aromático do manjericão fresco.</p>
+        <div class="flavor__foot">
+          <span>Pote 120ml</span>
+          <span class="flavor__price">R$ 19</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="flavor flavor--chocolate reveal-up">
+      <div class="flavor__media">
+        <img src="https://images.unsplash.com/photo-1560801619-01d71da0f70c?auto=format&fit=crop&w=900&q=80" alt="Sorvete de chocolate belga 70%" loading="lazy"/>
+      </div>
+      <div class="flavor__body">
+        <div class="flavor__top">
+          <span class="flavor__num">04</span>
+          <span class="flavor__tag">clássico</span>
+        </div>
+        <h3 class="flavor__name">Chocolate<br/>Belga 70%</h3>
+        <p class="flavor__desc">Intenso, aveludado e irresistível. Para os amantes de chocolate que não abrem mão do sabor de verdade.</p>
+        <div class="flavor__foot">
+          <span>Pote 120ml</span>
+          <span class="flavor__price">R$ 20</span>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <div class="flavors__cta reveal-up">
+    <a href="#" class="link-arrow">
+      Ver cardápio completo
+      <svg viewBox="0 0 24 24" width="20" height="20"><path d="M4 12h15M12 5l7 7-7 7" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- ========== DIFFERENTIATORS ========== -->
+<section class="diffs" id="diferenciais">
+  <header class="diffs__head">
+    <span class="eyebrow reveal-up">— por que somos diferentes</span>
+    <h2 class="display reveal-up">
+      Três coisas que <em class="display__em">não negociamos.</em>
+    </h2>
+  </header>
+
+  <div class="diffs__grid">
+    <article class="diff reveal-up">
+      <div class="diff__icon">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M32 8c-2 8-10 12-10 22a10 10 0 0020 0c0-10-8-14-10-22z"/>
+          <path d="M32 22c-1 4-4 6-4 10a4 4 0 008 0c0-4-3-6-4-10z" fill="currentColor" fill-opacity=".15"/>
+          <path d="M22 50h20M20 56h24"/>
+        </svg>
+      </div>
+      <span class="diff__num">01 / 03</span>
+      <h3 class="diff__title">Ingredientes naturais</h3>
+      <p class="diff__text">Frutas frescas, leite integral e produtos selecionados. Nada de essências artificiais ou xaropes industrializados.</p>
+    </article>
+
+    <article class="diff reveal-up">
+      <div class="diff__icon">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="32" cy="32" r="22"/>
+          <path d="M32 16v16l10 6"/>
+          <path d="M32 4v4M32 56v4M4 32h4M56 32h4"/>
+        </svg>
+      </div>
+      <span class="diff__num">02 / 03</span>
+      <h3 class="diff__title">Produção diária</h3>
+      <p class="diff__text">Preparados todas as manhãs em pequenas quantidades, para garantir frescor e textura ideais em cada colherada.</p>
+    </article>
+
+    <article class="diff reveal-up">
+      <div class="diff__icon">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M16 24h32l-3 28a4 4 0 01-4 4H23a4 4 0 01-4-4l-3-28z"/>
+          <path d="M22 24v-6a10 10 0 0120 0v6"/>
+          <path d="M26 36l12 12M38 36L26 48" stroke-width="1.4"/>
+        </svg>
+      </div>
+      <span class="diff__num">03 / 03</span>
+      <h3 class="diff__title">Sem conservantes</h3>
+      <p class="diff__text">O que você come hoje foi feito hoje. Sorvete bom não precisa de data de validade longa.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ========== TESTIMONIALS ========== -->
+<section class="testi" id="depoimentos">
+  <header class="testi__head">
+    <span class="eyebrow reveal-up">— depoimentos</span>
+    <h2 class="display reveal-up">
+      O que dizem <em class="display__em">por aí.</em>
+    </h2>
+  </header>
+
+  <div class="testi__grid">
+    <figure class="testi__card testi__card--1 reveal-up">
+      <div class="testi__stars">★★★★★</div>
+      <blockquote>
+        “Nunca pensei que um sorvete de bairro pudesse me impressionar tanto. O de pistache é de outro nível — viro cliente toda semana.”
+      </blockquote>
+      <figcaption>
+        <div class="testi__avatar testi__avatar--1">AP</div>
+        <div>
+          <strong>Ana Paula</strong>
+          <span>34 anos · Joaçaba</span>
+        </div>
+      </figcaption>
+    </figure>
+
+    <figure class="testi__card testi__card--2 reveal-up">
+      <div class="testi__stars">★★★★★</div>
+      <blockquote>
+        “Trouxe minha filha no aniversário dela e foi um sucesso. O ambiente é lindo, o atendimento é carinhoso e os sabores são incríveis.”
+      </blockquote>
+      <figcaption>
+        <div class="testi__avatar testi__avatar--2">RM</div>
+        <div>
+          <strong>Ricardo Mendes</strong>
+          <span>pai de uma cliente fiel</span>
+        </div>
+      </figcaption>
+    </figure>
+
+    <figure class="testi__card testi__card--3 reveal-up">
+      <div class="testi__stars">★★★★★</div>
+      <blockquote>
+        “Finalmente uma sorveteria que usa ingrediente de verdade. Consigo sentir a diferença. Não consigo mais comer sorvete industrializado depois disso.”
+      </blockquote>
+      <figcaption>
+        <div class="testi__avatar testi__avatar--3">CT</div>
+        <div>
+          <strong>Camila Torres</strong>
+          <span>cliente desde 2021</span>
+        </div>
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ========== VISIT ========== -->
+<section class="visit" id="visite">
+  <div class="visit__inner">
+    <div class="visit__copy">
+      <span class="eyebrow reveal-up">— venha nos visitar</span>
+      <h2 class="display reveal-up">
+        Estamos no coração
+        <em class="display__em">do bairro.</em>
+      </h2>
+      <p class="visit__text reveal-up">
+        Estamos no coração do bairro, com estacionamento fácil e um espaço pensado para você relaxar e curtir cada momento.
+      </p>
+
+      <div class="visit__info reveal-up">
+        <div class="visit__block">
+          <span class="visit__label">Endereço</span>
+          <p>Rua das Flores, 142 — Centro<br/>Joaçaba, SC</p>
+        </div>
+        <div class="visit__block">
+          <span class="visit__label">Horários</span>
+          <p>
+            Seg–Sex · 13h às 22h<br/>
+            Sáb, Dom e feriados · 12h às 23h
+          </p>
+        </div>
+      </div>
+
+      <a href="#" class="btn btn--dark reveal-up">
+        Abrir no Google Maps
+        <svg viewBox="0 0 24 24" width="18" height="18"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+
+    <div class="visit__media reveal-up">
+      <img src="images/building-inside.png" alt="Fachada externa da Gelato & Cia em uma esquina, com toldos e mesas na calçada"/>
+      <div class="visit__media-card">
+        <span class="visit__media-card-eye">★ 4.9 · 312 avaliações</span>
+        <span class="visit__media-card-name">Google Reviews</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="foot">
+  <div class="foot__band" aria-hidden="true">
+    <div class="foot__band-track">
+      <span>Gelato &amp; Cia</span><em>✺</em>
+      <span>Feito com amor</span><em>✺</em>
+      <span>Servido com alegria</span><em>✺</em>
+      <span>Joaçaba · SC</span><em>✺</em>
+      <span>Gelato &amp; Cia</span><em>✺</em>
+      <span>Feito com amor</span><em>✺</em>
+      <span>Servido com alegria</span><em>✺</em>
+      <span>Joaçaba · SC</span><em>✺</em>
+    </div>
+  </div>
+
+  <div class="foot__inner">
+    <div class="foot__brand">
+      <img src="images/logo.png" alt="Gelato & Cia logo" class="foot__logo"/>
+      <p class="foot__tag">Feito com ingredientes reais, para momentos reais.</p>
+    </div>
+
+    <div class="foot__col">
+      <span class="foot__head">Navegar</span>
+      <a href="#top">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#visite">Onde estamos</a>
+    </div>
+
+    <div class="foot__col">
+      <span class="foot__head">Redes</span>
+      <a href="#">Instagram <em>↗</em></a>
+      <a href="#">TikTok <em>↗</em></a>
+      <a href="#">WhatsApp <em>↗</em></a>
+    </div>
+
+    <div class="foot__col foot__col--news">
+      <span class="foot__head">Receba os sabores da semana</span>
+      <form class="foot__news" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Inscrito ✓';">
+        <input type="email" required placeholder="seu@email.com" aria-label="seu email"/>
+        <button type="submit">Assinar</button>
+      </form>
+      <small>Sem spam. Só sabor.</small>
+    </div>
+  </div>
+
+  <div class="foot__legal">
+    <span>© 2025 Gelato &amp; Cia. Todos os direitos reservados.</span>
+    <span>Desenvolvido com <em>♥</em> em Joaçaba.</span>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
